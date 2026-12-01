@@ -53,9 +53,9 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
     margin-right: calc(-1 * var(--size-4-9));
     margin-bottom: 0;
     background: unset;
-    background-color: rgba(var(--canvas-color), var(--cc-header-opacity-level));
+    background-color: rgb(from var(--canvas-color) r g b / var(--cc-header-opacity-level));
     border-width: 0px;
-    border-bottom: 2px solid rgba(var(--canvas-color));
+    border-bottom: 2px solid var(--canvas-color);
     border-radius: unset;
 
     .callout-icon {
@@ -112,9 +112,9 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
     right: 0;
     z-index: 0;
     background: unset;
-    background-color: rgba(var(--canvas-color), var(--cc-footers-opacity-level)) !important;
+    background-color: rgb(from var(--canvas-color) r g b / var(--cc-footers-opacity-level)) !important;
     border: unset;
-    border-top: 2px solid rgba(var(--canvas-color));
+    border-top: 2px solid var(--canvas-color);
     border-radius: unset;
 
     .callout-icon {
@@ -174,8 +174,8 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
     /* LEFT */
     width: var(--cc-label-width) !important;
     background: unset;
-    background-color: rgba(var(--canvas-color), var(--cc-labels-opacity-level)) !important;
-    border-right: 2px solid rgba(var(--canvas-color));
+    background-color: rgb(from var(--canvas-color) r g b / var(--cc-labels-opacity-level)) !important;
+    border-right: 2px solid var(--canvas-color);
     border-radius: unset;
     position: absolute;
     left: 0;
@@ -215,8 +215,8 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
     /* RIGHT */
     width: var(--cc-label-width) !important;
     background: unset;
-    background-color: rgba(var(--canvas-color), var(--cc-labels-opacity-level)) !important;
-    border-left: 2px solid rgba(var(--canvas-color));
+    background-color: rgb(from var(--canvas-color) r g b / var(--cc-labels-opacity-level)) !important;
+    border-left: 2px solid var(--canvas-color);
     border-radius: unset;
     position: absolute;
     right: 0;
@@ -286,11 +286,11 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
 }
 
 .canvas-node:not(.is-editing) .canvas-node-container:has(.cc-card-opaque) {
-  background-color: rgba(var(--canvas-color), 0.05) !important;
+  background-color: rgb(from var(--canvas-color) r g b / 0.05) !important;
 
   .canvas-node-content {
     background-color: unset !important;
-    background-color: rgba(var(--canvas-color), 0.05) !important;
+    background-color: rgb(from var(--canvas-color) r g b / 0.05) !important;
   }
 }
 
@@ -417,7 +417,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
 /* #region Fill */
 
 .canvas-node:not(.is-editing) .canvas-node-container:has(.cc-card-fill) {
-  background-color: rgba(var(--canvas-color));
+  background-color: var(--canvas-color);
   ;
   box-shadow: unset;
 }
@@ -430,7 +430,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
   background: var(--canvas-background) !important;
 
   .markdown-preview-view {
-    background: linear-gradient(0deg, rgba(var(--canvas-color), var(--cc-gradient-start)), rgba(var(--canvas-color), var(--cc-gradient-end)));
+    background: linear-gradient(0deg, rgb(from var(--canvas-color) r g b / var(--cc-gradient-start)), rgb(from var(--canvas-color) r g b / var(--cc-gradient-end)));
   }
 }
 
@@ -438,7 +438,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
   background: var(--canvas-background) !important;
 
   .markdown-preview-view {
-    background: linear-gradient(45deg, rgba(var(--canvas-color), var(--cc-gradient-start)), rgba(var(--canvas-color), var(--cc-gradient-end)));
+    background: linear-gradient(45deg, rgb(from var(--canvas-color) r g b / var(--cc-gradient-start)), rgb(from var(--canvas-color) r g b / var(--cc-gradient-end)));
   }
 }
 
@@ -446,7 +446,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
   background: var(--canvas-background) !important;
 
   .markdown-preview-view {
-    background: linear-gradient(90deg, rgba(var(--canvas-color), var(--cc-gradient-start)), rgba(var(--canvas-color), var(--cc-gradient-end)));
+    background: linear-gradient(90deg, rgb(from var(--canvas-color) r g b / var(--cc-gradient-start)), rgb(from var(--canvas-color) r g b / var(--cc-gradient-end)));
   }
 }
 
@@ -454,7 +454,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
   background: var(--canvas-background) !important;
 
   .markdown-preview-view {
-    background: linear-gradient(135deg, rgba(var(--canvas-color), var(--cc-gradient-start)), rgba(var(--canvas-color), var(--cc-gradient-end)));
+    background: linear-gradient(135deg, rgb(from var(--canvas-color) r g b / var(--cc-gradient-start)), rgb(from var(--canvas-color) r g b / var(--cc-gradient-end)));
   }
 }
 
@@ -462,7 +462,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
   background: var(--canvas-background) !important;
 
   .markdown-preview-view {
-    background: linear-gradient(180deg, rgba(var(--canvas-color), var(--cc-gradient-start)), rgba(var(--canvas-color), var(--cc-gradient-end)));
+    background: linear-gradient(180deg, rgb(from var(--canvas-color) r g b / var(--cc-gradient-start)), rgb(from var(--canvas-color) r g b / var(--cc-gradient-end)));
   }
 }
 
@@ -470,7 +470,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
   background: var(--canvas-background) !important;
 
   .markdown-preview-view {
-    background: linear-gradient(225deg, rgba(var(--canvas-color), var(--cc-gradient-start)), rgba(var(--canvas-color), var(--cc-gradient-end)));
+    background: linear-gradient(225deg, rgb(from var(--canvas-color) r g b / var(--cc-gradient-start)), rgb(from var(--canvas-color) r g b / var(--cc-gradient-end)));
   }
 }
 
@@ -478,7 +478,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
   background: var(--canvas-background) !important;
 
   .markdown-preview-view {
-    background: linear-gradient(270deg, rgba(var(--canvas-color), var(--cc-gradient-start)), rgba(var(--canvas-color), var(--cc-gradient-end)));
+    background: linear-gradient(270deg, rgb(from var(--canvas-color) r g b / var(--cc-gradient-start)), rgb(from var(--canvas-color) r g b / var(--cc-gradient-end)));
   }
 }
 
@@ -486,7 +486,7 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
   background: var(--canvas-background) !important;
 
   .markdown-preview-view {
-    background: linear-gradient(315deg, rgba(var(--canvas-color), var(--cc-gradient-start)), rgba(var(--canvas-color), var(--cc-gradient-end)));
+    background: linear-gradient(315deg, rgb(from var(--canvas-color) r g b / var(--cc-gradient-start)), rgb(from var(--canvas-color) r g b / var(--cc-gradient-end)));
   }
 }
 
@@ -497,8 +497,8 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
 .canvas-node:not(.is-editing) .canvas-node-container:has(.cc-border-left, .cc-border-right, .cc-border-top, .cc-border-bottom) {
   border-radius: 0;
   box-shadow: none;
-  border-color: rgba(var(--canvas-color));
-  border: var(--border-width) solid rgba(var(--canvas-color));
+  border-color: var(--canvas-color);
+  border: var(--border-width) solid var(--canvas-color);
 
   &:not(:has(.cc-border-left)) {
     border-left: unset;
@@ -528,28 +528,28 @@ you acknowledge that you have read, understand, and agree to be bound by this Li
 
 .canvas-node:not(.is-editing) .canvas-node-container:has(.cc-border-squared) {
   border-radius: 0 !important;
-  border-color: rgba(var(--canvas-color));
+  border-color: var(--canvas-color);
 }
 
 .canvas-node:not(.is-editing) .canvas-node-container:has(.cc-border-dotted) {
   border-style: dotted;
   box-shadow: unset;
   border-width: 3px;
-  border-color: rgba(var(--canvas-color));
+  border-color: var(--canvas-color);
 }
 
 .canvas-node:not(.is-editing) .canvas-node-container:has(.cc-border-dashed) {
   border-style: dashed;
   box-shadow: unset;
   border-width: 3px;
-  border-color: rgba(var(--canvas-color));
+  border-color: var(--canvas-color);
 }
 
 .canvas-node:not(.is-editing) .canvas-node-container:has(.cc-border-double) {
   border-style: double;
   box-shadow: unset;
   border-width: 5px;
-  border-color: rgba(var(--canvas-color));
+  border-color: var(--canvas-color);
 }
 
 /* Drop Shadow */
